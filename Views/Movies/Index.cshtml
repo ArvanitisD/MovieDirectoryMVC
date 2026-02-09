@@ -1,0 +1,99 @@
+﻿@model IEnumerable<Movie_Directory_MVC_.Models.Movie>
+
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Movies";
+}
+
+<div class="row g-4">
+
+    <!-- Left column: Movie list -->
+    <div class="col-lg-8">
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h1 class="fw-bold">Movies</h1>
+            <a asp-action="Create" class="btn btn-primary btn-lg">+ Add Movie</a>
+        </div>
+
+        <div class="card shadow-sm">
+            <div class="card-body p-0">
+                <table class="table table-hover table-striped mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Title</th>
+                            <th>Genre</th>
+                            <th>Release Year</th>
+                            <th>Rating</th>
+                            <th style="width: 120px;"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var movie in Model)
+                        {
+                            @await Html.PartialAsync("_MoviesRow", movie)
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Right column: Sidebar -->
+    <div class="col-lg-4">
+
+        <div class="sticky-top" style="top: 90px;">
+            @await Component.InvokeAsync("TopRatedMovies", new { count = 3 })
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+@* @using Movie_Directory_MVC_.Models
+@model List<Movie_Directory_MVC_.Models.Movie> 
+
+@{
+    Layout = "_MoviesLayout";
+    ViewData["Title"] = "Movies";
+}
+
+<div class="row">
+    <div class="col-md-8">
+       
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h1 class="mb-0">Movies</h1>
+            <a asp-action="Create" class="btn btn-success">Create New Movie</a>
+        </div>
+        <table class="table table-hover table-bordered shadow-sm">
+            <thead class="table-dark">
+                <tr>
+                    <th>Title</th>
+                    <th>Genre</th>
+                    <th>Release Year</th>
+                    <th>Rating</th>
+                    <th style="width: 120px;"></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var movie in Model)
+                {
+                    @await Html.PartialAsync("_MoviesRow", movie)
+                }
+            </tbody>
+        </table>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="sticky-top" style="top: 80px;">
+            @await Component.InvokeAsync("TopRatedMovies", new { count = 3 })
+        </div>
+
+    </div>
+</div>
+ *@

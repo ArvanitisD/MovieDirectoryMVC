@@ -1,0 +1,98 @@
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\Movie Directory(MVC).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\Movie Directory(MVC).AssemblyInfoInputs.cache
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\Movie Directory(MVC).AssemblyInfo.cs
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\Movie Directory(MVC).csproj.CoreCompileInputs.cache
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\Movie Directory(MVC).MvcApplicationPartsAssemblyInfo.cache
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\Movie Directory(MVC).RazorAssemblyInfo.cache
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\Movie Directory(MVC).RazorAssemblyInfo.cs
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\bin\Debug\net10.0\appsettings.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\bin\Debug\net10.0\Movie Directory(MVC).staticwebassets.runtime.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\bin\Debug\net10.0\Movie Directory(MVC).staticwebassets.endpoints.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\bin\Debug\net10.0\Movie Directory(MVC).exe
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\bin\Debug\net10.0\Movie Directory(MVC).deps.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\bin\Debug\net10.0\Movie Directory(MVC).runtimeconfig.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\bin\Debug\net10.0\Movie Directory(MVC).dll
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\bin\Debug\net10.0\Movie Directory(MVC).pdb
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\scopedcss\bundle\Movie Directory(MVC).styles.css
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\scopedcss\projectbundle\Movie Directory(MVC).bundle.scp.css
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\byuoblq5i4-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\53sccfavet-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\k5a156ls5y-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\c9qabfaanv-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\27dtlqbogf-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\8s44kz7gb2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\96s9db9bly-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\1f50z1ntlk-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\f0eqmb4iug-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\e0x47zkvto-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\be5jf1rmo9-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\v2vdw2ucvr-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\6ztxjf3hp2-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\18c1vj1xxe-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\g03dayjbqi-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\xdekpept6h-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\1wtya4v5sf-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\r5j2iorsw5-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\3x9uf2qrby-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\zz15x33kqn-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\phfftd8l3v-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\f7x96rwe4d-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\xcq7xeos9s-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\uu6z79n079-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\8ndzag8icf-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\e17hm0ws5j-{0}-06098lyss8-06098lyss8.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\r30mr6rs1l-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\jq9s8rbif4-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\f0eouopn09-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\vsxnk1zg0q-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\i0k9158we2-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\l46n0y1a9v-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\unkprn5vz6-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\3palkmzsd5-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\ikok45egtw-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\a9qdt01sic-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\owr9ohvggn-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\5duh4efg4d-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\po8gn3ioyl-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\f0dg4rweyl-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\z4hahihiim-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\9gyc7qjpsa-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\158d9mijpe-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\6g2g6qdpyk-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\ttb2t8n9kt-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\1lcntvmxky-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\vmjczzkcwj-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\jupa5uher8-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\6nu759u6ok-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\zpvnjlgy95-{0}-356vix0kms-356vix0kms.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\nejmcjic3q-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\v7b5gu7mz0-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\ku4ec0l4a8-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\pu3kwr1wam-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\scieq98eck-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\q6b7c01y2l-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\qnkfck1xgm-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\x9qpxys2c6-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\cuhf05z153-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\h18a4x7xv7-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\lbjv24n44o-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\tb2oc3z95c-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\Movie Directory(MVC).dll
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\refint\Movie Directory(MVC).dll
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\Movie Directory(MVC).pdb
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\Movie Directory(MVC).genruntimeconfig.cache
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\ref\Movie Directory(MVC).dll
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\wzp9r57jj8-{0}-l5hfyu70sa-l5hfyu70sa.gz
+C:\Users\arvan\source\repos\Movie Directory(MVC)\Movie Directory(MVC)\obj\Debug\net10.0\compressed\nolp2uokkt-{0}-l5hfyu70sa-l5hfyu70sa.gz

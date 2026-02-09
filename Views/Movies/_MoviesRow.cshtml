@@ -1,0 +1,11 @@
+﻿@model Movie_Directory_MVC_.Models.Movie
+
+<tr>
+    <td>@Model.Title</td>
+    <td>@Model.Genre</td>
+    <td>@Model.ReleaseYear</td>
+    <td>@Model.Rating</td>
+    <td>
+        <a asp-action="Details" asp-route-id="@Model.Id" class="btn btn-sm btn-info">Details</a>
+    </td>
+</tr>
